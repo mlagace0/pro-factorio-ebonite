@@ -203,4 +203,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Factorio · Updated 2026-12-13 · Shared under the MIT License*
+*Factorio · Updated 2026-12-14 · Shared under the MIT License*
