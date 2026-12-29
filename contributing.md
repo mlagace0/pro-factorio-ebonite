@@ -203,7 +203,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Factorio · Updated 2026-12-28 · Shared under the MIT License*
+*Factorio · Updated 2026-12-29 · Shared under the MIT License*
 
 
-Updated 2026-12-28.
+Updated 2026-12-29.
